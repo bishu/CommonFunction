@@ -25,9 +25,5 @@
     },
     "config": {
         "sort-packages": true
-    },
-    "suggest": {
-        "google/auth": "Required when using FcmSendNotification (install compatible 1.x).",
-        "guzzlehttp/guzzle": "Required when using FcmSendNotification (install compatible 7.x)."
     }
 }

@@ -163,3 +163,7 @@ return ApiSuccess("Valid mobile", [
 - `2.0.0` — breaking changes such as changing return values, parameters, or removing functions
 
 Do not use `dev-main` in existing production PHPMaker projects when a stable tagged release is available.
+
+## Notification module separation
+
+FCM notification delivery now belongs to CommonExtension, not CommonFunction. The former `FcmSendNotification()` helper is removed from this development revision; existing applications calling it must migrate before upgrading. Existing pinned releases are unaffected. Use CommonExtension's authenticated and audited notification APIs. No automatic dependency upgrade or stable release is implied.
